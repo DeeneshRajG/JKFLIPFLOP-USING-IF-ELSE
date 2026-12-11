@@ -35,7 +35,7 @@ The maximum possible groupings of adjacent ones are already shown in the figure.
 **PROGRAM**
 
 
-~~~
+```
 module JK_FlipFlop (
     input  clk,
     input  J,
@@ -56,7 +56,7 @@ always @(posedge clk) begin
 end
 
 endmodule
-~~~
+```
 
 
 /* Program for flipflops and verify its truth table in quartus using Verilog programming. 
